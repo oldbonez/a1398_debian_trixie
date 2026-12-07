@@ -1,0 +1,77 @@
+tap "hashicorp/tap", trusted: { formulae: ["vagrant"] }
+# Run your GitHub Actions locally
+brew "act"
+# Static checker for GitHub Actions workflow files
+brew "actionlint"
+# Official Amazon AWS command-line interface
+brew "awscli"
+# Clone of cat(1) with syntax highlighting and Git integration
+brew "bat"
+# Prevent cloud misconfigurations during build-time for IaC tools
+brew "checkov"
+# Tool for exploring each layer in a docker image
+brew "dive"
+# Modern, maintained replacement for ls
+brew "eza"
+# Simple, fast and user-friendly alternative to find
+brew "fd"
+# Command-line fuzzy finder written in Go
+brew "fzf"
+# GitHub command-line tool
+brew "gh"
+# Create and edit releases on Github (and upload artifacts)
+brew "github-release"
+# Official GitLab CI runner
+brew "gitlab-runner"
+# Open-source GitLab command-line tool
+brew "glab"
+# Vulnerability scanner for container images and filesystems
+brew "grype"
+# Kubernetes package manager
+brew "helm"
+# Improved top (interactive process viewer)
+brew "htop"
+# Lightweight and flexible command-line JSON processor
+brew "jq"
+# Kubernetes CLI To Manage Your Clusters In Style!
+brew "k9s"
+# Kubernetes command-line interface
+brew "kubernetes-cli"
+# Python version management
+brew "pyenv"
+# Pyenv plugin to manage virtualenv
+brew "pyenv-virtualenv"
+# Ruby version manager
+brew "rbenv"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# CLI for generating a Software Bill of Materials from container images
+brew "syft"
+# Terminal multiplexer
+brew "tmux"
+# Display directories as trees (with optional color/HTML output)
+brew "tree"
+# Extremely fast Python package installer and resolver, written in Rust
+brew "uv"
+# Executes a program periodically, showing output fullscreen
+brew "watch"
+# Linter for YAML files
+brew "yamllint"
+# Tool for managing your YubiKey configuration
+brew "ykman"
+# Process YAML, JSON, XML, CSV and properties documents from the CLI
+brew "yq"
+# Additional completion definitions for zsh
+brew "zsh-completions"
+# Consul
+brew "hashicorp/tap/consul", trusted: true
+# Packer
+brew "hashicorp/tap/packer", trusted: true
+# Terraform
+brew "hashicorp/tap/terraform", trusted: true
+# Vault
+brew "hashicorp/tap/vault", trusted: true
+# Set of tools to manage resources and applications hosted on Google Cloud
+cask "gcloud-cli"
+# Development environment
+cask "vagrant"
